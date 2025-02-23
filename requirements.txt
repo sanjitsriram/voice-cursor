@@ -1,0 +1,21 @@
+# Voice Recognition
+speechrecognition  # Converts speech to text
+
+# Mouse & Keyboard Automation
+pyautogui  # Controls mouse and keyboard actions
+
+# Text-to-Speech Conversion
+pyttsx3  # Converts text to speech
+
+# Audio Processing
+pyaudio  # Captures microphone input (required for speech recognition)
+
+# Process Management (Optional: To check and close apps)
+psutil  # Manages running processes
+
+# Web Automation (Optional: If opening websites using automation)
+webbrowser  # Opens and controls web browsers
+
+# AI & NLP Enhancements (Optional: For better voice command processing)
+nltk  # Natural Language Processing (For advanced command understanding)
+transformers  # Advanced AI models (optional for future improvements)
